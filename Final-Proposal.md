@@ -11,7 +11,10 @@ Controller to move the rock left/right makes the player to use and hit the trees
 * Level completion and game over logic
 
 ### Wireframes
-![Image](file:///Users/nandeeswari/Desktop/JSProjectRockNRoll/frontend/wireframe.png)
+
+* This app will consist of single screen with game board, game controls and nav links to GitHub and LinkedIn. Game controls will include Start, Pause and Reset buttons along with control options. 
+
+![Wireframe](file:///Users/nandeeswari/Desktop/JSProjectRockNRoll/frontend/wireframe.png)
 
 ### Technologies
 
