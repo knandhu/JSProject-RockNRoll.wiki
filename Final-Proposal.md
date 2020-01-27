@@ -10,6 +10,9 @@ Controller to move the rock left/right makes the player to use and hit the trees
 * Start, pause and reset the game board
 * Level completion and game over logic
 
+### Wireframes
+![Image](file:///Users/nandeeswari/Desktop/JSProjectRockNRoll/frontend/wireframe.png)
+
 ### Technologies
 
 * D3, canvas, Three.js
