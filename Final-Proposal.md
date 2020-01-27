@@ -14,8 +14,7 @@ Controller to move the rock left/right makes the player to use and hit the trees
 
 * This app will consist of single screen with game board, game controls and nav links to GitHub and LinkedIn. Game controls will include Start, Pause and Reset buttons along with control options. 
 
-![Wireframe](file:///Users/nandeeswari/Desktop/JSProjectRockNRoll/frontend/wireframe.png)
-
+![Wireframe](https://s3.amazonaws.com/assets.mockflow.com/app/wireframepro/company/Ca7abfb3fa8fe4b7292faa11748618bf8/projects/M9fe1e46da654fd47f25f6afd763512091580162778053/pages/774f86d877ca47c7b7511f55655a9796/image/774f86d877ca47c7b7511f55655a9796.png)
 ### Technologies
 
 * D3, canvas, Three.js
