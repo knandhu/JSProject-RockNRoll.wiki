@@ -24,3 +24,7 @@ Create a project set up and understand the technologies needed to implement the 
 * Day 4 - Work on the user interaction with the rock.
 * Day 5 - Creating a game logic 
 * Day 6 - Bug fixes and Production README
+
+### Bonus Features
+
+* User to select on the environment to play the game, mountain with rain, fog effects
